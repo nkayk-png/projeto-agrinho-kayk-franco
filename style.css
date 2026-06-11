@@ -1,0 +1,284 @@
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* =========================
+   CONFIGURAÇÕES GERAIS
+========================= */
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background:#0f1117;
+    color:#ffffff;
+    line-height:1.6;
+}
+
+a{
+    text-decoration:none;
+}
+
+/* =========================
+   CABEÇALHO
+========================= */
+
+.header{
+    background:#181c24;
+    padding:20px;
+    border-bottom:2px solid #ffd600;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.logo h1{
+    color:#ffd600;
+}
+
+.logo p{
+    color:#aaa;
+}
+
+.menu-categorias{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.menu-categorias a{
+    color:white;
+    transition:0.3s;
+}
+
+.menu-categorias a:hover{
+    color:#ffd600;
+}
+
+/* =========================
+   BOARDS
+========================= */
+
+.boards{
+    display:flex;
+    gap:10px;
+    padding:15px;
+    overflow-x:auto;
+    background:#131722;
+}
+
+.boards button{
+    background:#202632;
+    color:white;
+    border:none;
+    padding:10px 16px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.boards button:hover{
+    background:#ffd600;
+    color:black;
+}
+
+/* =========================
+   LAYOUT PRINCIPAL
+========================= */
+
+.container{
+    display:grid;
+    grid-template-columns: 3fr 1fr;
+    gap:20px;
+    padding:20px;
+}
+
+.main-content{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.sidebar{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+/* =========================
+   CARDS
+========================= */
+
+.card{
+    background:#181c24;
+    padding:20px;
+    border-radius:12px;
+    border:1px solid #2b3242;
+}
+
+.card h2{
+    margin-bottom:15px;
+    color:#ffd600;
+}
+
+/* =========================
+   FORMULÁRIOS
+========================= */
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background:#242b38;
+    color:white;
+}
+
+input:focus,
+textarea:focus{
+    outline:2px solid #ffd600;
+}
+
+button{
+    background:#ffd600;
+    color:black;
+    border:none;
+    padding:12px;
+    border-radius:8px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:translateY(-2px);
+}
+
+/* =========================
+   TÓPICOS
+========================= */
+
+.topic{
+    margin-top:20px;
+    padding:20px;
+    background:#202632;
+    border-radius:10px;
+}
+
+.topic-header{
+    margin-bottom:10px;
+}
+
+.topic-header h3{
+    color:#ffd600;
+}
+
+.topic-header span{
+    color:#b8b8b8;
+    font-size:14px;
+}
+
+.topic p{
+    margin:15px 0;
+}
+
+/* =========================
+   RESPOSTAS
+========================= */
+
+.replies{
+    margin-top:20px;
+    border-top:1px solid #3b4455;
+    padding-top:15px;
+}
+
+.replies h4{
+    margin-bottom:10px;
+}
+
+.reply{
+    background:#2a3242;
+    padding:10px;
+    border-radius:8px;
+    margin-bottom:10px;
+}
+
+.reply-form{
+    margin-top:10px;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar li{
+    padding:8px 0;
+    border-bottom:1px solid #2f3645;
+}
+
+/* =========================
+   RODAPÉ
+========================= */
+
+.footer{
+    text-align:center;
+    padding:20px;
+    margin-top:20px;
+    border-top:2px solid #ffd600;
+    background:#181c24;
+}
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+
+@media (max-width: 900px){
+
+    .container{
+        grid-template-columns:1fr;
+    }
+
+    .sidebar{
+        order:-1;
+    }
+
+}
+
+@media (max-width: 600px){
+
+    .header{
+        flex-direction:column;
+        gap:15px;
+        text-align:center;
+    }
+
+    .menu-categorias{
+        justify-content:center;
+    }
+
+    .boards{
+        padding:10px;
+    }
+
+    .topic{
+        padding:15px;
+    }
+
+}
