@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeoForum</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="header">
+        <div class="logo">
+            <h1>NeoForum</h1>
+            <p>Comunidade de Discussões</p>
+        </div>
+
+        <nav class="menu-categorias">
+            <a href="#">Tecnologia</a>
+            <a href="#">Games</a>
+            <a href="#">Programação</a>
+            <a href="#">Design</a>
+            <a href="#">Off Topic</a>
+        </nav>
+    </header>
+
+    <!-- BARRA DE CANAIS -->
+    <section class="boards">
+        <button>💻 Tecnologia</button>
+        <button>🎮 Games</button>
+        <button>🚀 Startups</button>
+        <button>📱 Mobile</button>
+        <button>🎨 Design</button>
+        <button>☕ Café</button>
+    </section>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="container">
+
+        <!-- COLUNA ESQUERDA -->
+        <section class="main-content">
+
+            <!-- FORMULÁRIO -->
+            <div class="card">
+                <h2>Criar Novo Tópico</h2>
+
+                <form>
+                    <input
+                        type="text"
+                        placeholder="Título do tópico"
+                        required
+                    >
+
+                    <textarea
+                        placeholder="Escreva sua mensagem..."
+                        rows="5"
+                        required
+                    ></textarea>
+
+                    <button type="submit">
+                        Publicar Tópico
+                    </button>
+                </form>
+            </div>
+
+            <!-- TÓPICOS -->
+            <div class="card">
+                <h2>Tópicos Ativos</h2>
+
+                <!-- TÓPICO 1 -->
+                <article class="topic">
+                    <div class="topic-header">
+                        <h3>Como aprender JavaScript em 2025?</h3>
+                        <span>por João • 25 respostas</span>
+                    </div>
+
+                    <p>
+                        Quais cursos e projetos vocês recomendam para
+                        quem está começando?
+                    </p>
+
+                    <!-- RESPOSTAS -->
+                    <div class="replies">
+                        <h4>Respostas</h4>
+
+                        <div class="reply">
+                            <strong>Maria:</strong>
+                            Faça projetos práticos desde o início.
+                        </div>
+
+                        <div class="reply">
+                            <strong>Carlos:</strong>
+                            Aprenda HTML e CSS junto com JavaScript.
+                        </div>
+
+                        <form class="reply-form">
+                            <input
+                                type="text"
+                                placeholder="Escreva uma resposta..."
+                            >
+                            <button>Responder</button>
+                        </form>
+                    </div>
+                </article>
+
+                <!-- TÓPICO 2 -->
+                <article class="topic">
+                    <div class="topic-header">
+                        <h3>Melhores jogos multiplayer atuais?</h3>
+                        <span>por Ana • 12 respostas</span>
+                    </div>
+
+                    <p>
+                        Estou procurando algo para jogar com amigos.
+                    </p>
+
+                    <div class="replies">
+                        <h4>Respostas</h4>
+
+                        <div class="reply">
+                            <strong>Pedro:</strong>
+                            Recomendo Helldivers 2.
+                        </div>
+
+                        <div class="reply">
+                            <strong>Lucas:</strong>
+                            Valorant continua muito forte.
+                        </div>
+
+                        <form class="reply-form">
+                            <input
+                                type="text"
+                                placeholder="Escreva uma resposta..."
+                            >
+                            <button>Responder</button>
+                        </form>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="card">
+                <h2>📊 Estatísticas</h2>
+
+                <ul>
+                    <li>Usuários: 4.582</li>
+                    <li>Tópicos: 12.450</li>
+                    <li>Mensagens: 98.721</li>
+                    <li>Online agora: 156</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2>📜 Regras</h2>
+
+                <ul>
+                    <li>Respeite todos os membros.</li>
+                    <li>Sem spam.</li>
+                    <li>Sem conteúdo ilegal.</li>
+                    <li>Use a categoria correta.</li>
+                    <li>Evite linguagem ofensiva.</li>
+                </ul>
+            </div>
+
+        </aside>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+        <p>
+            © 2025 NeoForum - Todos os direitos reservados.
+        </p>
+    </footer>
+
+</body>
+</html>
